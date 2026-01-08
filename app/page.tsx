@@ -9,7 +9,7 @@ import { CtaSection } from "@/components/cta-section"
 
 export default function Page() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen bg-gradient-to-b from-white via-white to-[#fef7f7]">
       <HeroSection />
       <ProblemSection />
       <StepsSection />

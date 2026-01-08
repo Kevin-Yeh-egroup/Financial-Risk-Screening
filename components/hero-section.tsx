@@ -3,7 +3,7 @@ import { ArrowRight, Sparkles } from "lucide-react"
 
 export function HeroSection() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-background to-muted/20 px-6 py-24 sm:py-32 lg:px-8">
+    <section className="relative overflow-hidden bg-gradient-to-b from-white via-white to-[#fef7f7] px-6 py-24 sm:py-32 lg:px-8">
       <div className="mx-auto max-w-4xl text-center">
         <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm text-primary">
           <Sparkles className="size-4" />
@@ -24,13 +24,10 @@ export function HeroSection() {
           多維度指標進行風險辨識，協助社工更精準掌握案家真實財務狀況。
         </p>
 
-        <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Button size="lg" className="group min-w-40 gap-2">
+        <div className="flex items-center justify-center">
+          <Button size="lg" className="group min-w-64 gap-2 text-lg px-8 py-6">
             立即體驗
-            <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
-          </Button>
-          <Button size="lg" variant="outline" className="min-w-40 bg-transparent">
-            了解更多
+            <ArrowRight className="size-5 transition-transform group-hover:translate-x-1" />
           </Button>
         </div>
       </div>

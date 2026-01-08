@@ -1,3 +1,5 @@
+import Image from "next/image"
+
 export function ComparisonSection() {
   const benefits = [
     "不只仰賴個人經驗，而是結構化多指標分析",
@@ -9,6 +11,19 @@ export function ComparisonSection() {
   return (
     <section className="bg-gradient-to-b from-primary/5 to-background px-6 py-16 sm:py-24 lg:px-8">
       <div className="mx-auto max-w-4xl text-center">
+        <div className="mb-12 flex flex-col items-center">
+          <div className="mb-4 w-full max-w-4xl rounded-lg border-2 border-primary/20 bg-card p-6 shadow-lg">
+            <Image 
+              src="/risk-sunburst-chart.png" 
+              alt="風險旭日圖" 
+              width={1200}
+              height={1200}
+              className="w-full h-auto rounded-md"
+            />
+          </div>
+          <p className="text-lg font-semibold text-foreground">風險旭日圖</p>
+        </div>
+
         <h2 className="mb-6 text-balance text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
           和傳統人工評估有什麼不同
         </h2>
